@@ -2,6 +2,13 @@
 
 lm3d is a Java 21 Three.js-inspired 3D library compiled for the browser with TeaVM; the demo is generated under `target/demo/`. Start with `README.md`, then `src/`, `tests/` and `scripts/`.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lm3d
+depends_on: lmctl-ai/lmcode-java
+```
+
 ## Build and test
 
 - Needs Java 21, Maven, Node 24.15+, `lmcode-java` at the commit pinned in README.md installed in the local Maven repo, and the LMCode compiler `@lmctl-ai/lmctl` at the pinned version (`LMCODE_COMPILER_MODULE` must point at its `dist/dsl.js`).
